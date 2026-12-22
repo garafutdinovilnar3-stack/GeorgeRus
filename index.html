@@ -143,11 +143,11 @@
 
       <nav class="hidden md:flex items-center gap-6 text-sm text-muted font-medium">
         <a href="#advantages" class="hover:text-ink transition-colors">Преимущества</a>
+        <a href="#reviews" class="hover:text-ink transition-colors">Отзывы</a>
         <a href="#process" class="hover:text-ink transition-colors">Как проходят уроки</a>
         <a href="#programs" class="hover:text-ink transition-colors">Направления</a>
         <a href="#pricing" class="hover:text-ink transition-colors">Прайс-лист</a>
         <a href="#request" class="hover:text-ink transition-colors">Оставить заявку</a>
-        <a href="#reviews" class="hover:text-ink transition-colors">Отзывы</a>
         <a href="#faq" class="hover:text-ink transition-colors">Вопросы</a>
       </nav>
 
@@ -165,11 +165,11 @@
     <!-- Mobile nav -->
     <div id="mobile-menu" class="hidden md:hidden border-t border-borderline bg-white px-4 py-3 space-y-1 shadow-lg">
       <a href="#advantages" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Преимущества</a>
+      <a href="#reviews" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Отзывы</a>
       <a href="#process" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Как проходят уроки</a>
       <a href="#programs" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Направления</a>
       <a href="#pricing" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Прайс-лист</a>
       <a href="#request" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Оставить заявку</a>
-      <a href="#reviews" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Отзывы</a>
       <a href="#faq" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Вопросы</a>
       <button type="button" data-open-modal="true" class="mobile-link w-full mt-2 bg-accent text-white text-sm font-medium px-4 py-2.5 rounded-lg">
         Получить скидку 10%
@@ -267,37 +267,6 @@
       </div>
     </section>
 
-    <!-- Promo Banner -->
-    <section class="py-4 sm:py-6">
-      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="bg-ink text-white rounded-2xl p-6 sm:p-8 lg:p-10 relative overflow-hidden">
-          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-            <div class="space-y-2 max-w-2xl">
-              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-300">
-                <i data-lucide="gift" class="w-4 h-4"></i>
-                Подарок для новых учеников
-              </div>
-              <h2 class="font-editorial text-2xl sm:text-3xl font-bold leading-snug">
-                Скидка 10% на первое занятие и бесплатная консультация
-              </h2>
-              <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
-                Напишите мне в Telegram кодовое слово <span class="text-white font-semibold">«СКИДКА»</span> — отвечу на все вопросы по подготовке к ОГЭ и ЕГЭ и помогу подобрать план занятий.
-              </p>
-            </div>
-            <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0">
-              <button type="button" id="copy-promo-btn" class="inline-flex items-center justify-center gap-2.5 bg-white text-ink hover:bg-amber-50 font-semibold text-sm px-5 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap">
-                <span class="tracking-wide">СКИДКА</span>
-                <i data-lucide="copy" class="w-4 h-4 text-accent"></i>
-              </button>
-              <button type="button" data-open-modal="true" class="text-xs text-neutral-300 hover:text-white underline underline-offset-4 cursor-pointer text-center">
-                Сформировать готовое сообщение →
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Advantages -->
     <section id="advantages" class="py-16 sm:py-20">
       <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -378,6 +347,194 @@
                   <span class="px-3 py-1 rounded-full bg-paper border border-borderline text-xs font-medium text-ink">Подготовка без стресса</span>
                 </div>
               </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Carousel Section -->
+    <section id="reviews" class="py-16 sm:py-20 bg-paper border-t border-borderline">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Реальные впечатления</div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+              Отзывы
+            </h2>
+            <p class="text-sm sm:text-base text-muted mt-1.5">
+              Скриншоты из Авито и переписок в Telegram — листайте свайпом или стрелками.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-borderline text-sm font-semibold text-ink shrink-0 self-start sm:self-auto">
+            <i data-lucide="star" class="w-4 h-4 fill-avito text-avito"></i>
+            <span>5,0</span>
+            <span class="text-borderline">|</span>
+            <span id="review-counter" class="tabular-nums text-muted font-medium">1 / 14</span>
+          </div>
+        </div>
+
+        <div class="relative bg-white border border-borderline rounded-2xl overflow-hidden shadow-sm">
+          <!-- Left / Right Arrow Controls -->
+          <button type="button" id="review-prev-btn" aria-label="Предыдущий отзыв" class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button type="button" id="review-next-btn" aria-label="Следующий отзыв" class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+
+          <!-- Swipeable dark stage for crisp dark-mode screenshots -->
+          <div id="reviews-track" class="reviews-track bg-[#141416] cursor-grab active:cursor-grabbing" tabindex="0" aria-label="Карусель отзывов">
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-01.jpg"
+                  alt="Отзыв ученика #1 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-02.jpg"
+                  alt="Отзыв ученика #2 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-03.jpg"
+                  alt="Отзыв ученика #3 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-04.jpg"
+                  alt="Отзыв ученика #4 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-05.jpg"
+                  alt="Отзыв ученика #5 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-06.jpg"
+                  alt="Отзыв ученика #6 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-07.jpg"
+                  alt="Отзыв ученика #7 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-08.jpg"
+                  alt="Отзыв ученика #8 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-09.jpg"
+                  alt="Отзыв ученика #9 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-10.jpg"
+                  alt="Отзыв ученика #10 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-11.jpg"
+                  alt="Отзыв ученика #11 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-12.jpg"
+                  alt="Отзыв ученика #12 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-13.jpg"
+                  alt="Отзыв ученика #13 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-14.jpg"
+                  alt="Отзыв ученика #14 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+          </div>
+
+          <!-- Instagram-style dots & swipe hint -->
+          <div class="px-4 py-4 bg-white border-t border-borderline flex flex-col items-center gap-2.5">
+            <div id="reviews-dots" class="flex flex-wrap items-center justify-center gap-1.5">
+            <button type="button" data-slide-to="0" data-active="true" aria-label="Отзыв 1" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="1" data-active="false" aria-label="Отзыв 2" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="2" data-active="false" aria-label="Отзыв 3" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="3" data-active="false" aria-label="Отзыв 4" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="4" data-active="false" aria-label="Отзыв 5" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="5" data-active="false" aria-label="Отзыв 6" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="6" data-active="false" aria-label="Отзыв 7" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="7" data-active="false" aria-label="Отзыв 8" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="8" data-active="false" aria-label="Отзыв 9" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="9" data-active="false" aria-label="Отзыв 10" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="10" data-active="false" aria-label="Отзыв 11" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="11" data-active="false" aria-label="Отзыв 12" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="12" data-active="false" aria-label="Отзыв 13" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="13" data-active="false" aria-label="Отзыв 14" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            </div>
+            <div class="flex items-center justify-between w-full max-w-xs sm:hidden pt-1">
+              <button type="button" id="review-prev-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">← Назад</button>
+              <span class="text-[11px] text-muted">свайпайте фото</span>
+              <button type="button" id="review-next-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">Далее →</button>
             </div>
           </div>
         </div>
@@ -710,193 +867,6 @@
       </div>
     </section>
 
-    <!-- Reviews Carousel Section -->
-    <section id="reviews" class="py-16 sm:py-20 bg-paper border-t border-borderline">
-      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Реальные впечатления</div>
-            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
-              Отзывы
-            </h2>
-            <p class="text-sm sm:text-base text-muted mt-1.5">
-              Скриншоты из Авито и переписок в Telegram — листайте свайпом или стрелками.
-            </p>
-          </div>
-          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-borderline text-sm font-semibold text-ink shrink-0 self-start sm:self-auto">
-            <i data-lucide="star" class="w-4 h-4 fill-avito text-avito"></i>
-            <span>5,0</span>
-            <span class="text-borderline">|</span>
-            <span id="review-counter" class="tabular-nums text-muted font-medium">1 / 14</span>
-          </div>
-        </div>
-
-        <div class="relative bg-white border border-borderline rounded-2xl overflow-hidden shadow-sm">
-          <!-- Left / Right Arrow Controls -->
-          <button type="button" id="review-prev-btn" aria-label="Предыдущий отзыв" class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
-            <i data-lucide="chevron-left" class="w-5 h-5"></i>
-          </button>
-          <button type="button" id="review-next-btn" aria-label="Следующий отзыв" class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
-            <i data-lucide="chevron-right" class="w-5 h-5"></i>
-          </button>
-
-          <!-- Swipeable dark stage for crisp dark-mode screenshots -->
-          <div id="reviews-track" class="reviews-track bg-[#141416] cursor-grab active:cursor-grabbing" tabindex="0" aria-label="Карусель отзывов">
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-01.jpg"
-                  alt="Отзыв ученика #1 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-02.jpg"
-                  alt="Отзыв ученика #2 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-03.jpg"
-                  alt="Отзыв ученика #3 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-04.jpg"
-                  alt="Отзыв ученика #4 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-05.jpg"
-                  alt="Отзыв ученика #5 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-06.jpg"
-                  alt="Отзыв ученика #6 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-07.jpg"
-                  alt="Отзыв ученика #7 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-08.jpg"
-                  alt="Отзыв ученика #8 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-09.jpg"
-                  alt="Отзыв ученика #9 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-10.jpg"
-                  alt="Отзыв ученика #10 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-11.jpg"
-                  alt="Отзыв ученика #11 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-12.jpg"
-                  alt="Отзыв ученика #12 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-13.jpg"
-                  alt="Отзыв ученика #13 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
-                <img
-                  src="img/review-14.jpg"
-                  alt="Отзыв ученика #14 о занятиях с Потаповым Георгием"
-                  loading="lazy"
-                  draggable="false"
-                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
-                />
-              </div>
-          </div>
-
-          <!-- Instagram-style dots & swipe hint -->
-          <div class="px-4 py-4 bg-white border-t border-borderline flex flex-col items-center gap-2.5">
-            <div id="reviews-dots" class="flex flex-wrap items-center justify-center gap-1.5">
-            <button type="button" data-slide-to="0" data-active="true" aria-label="Отзыв 1" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="1" data-active="false" aria-label="Отзыв 2" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="2" data-active="false" aria-label="Отзыв 3" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="3" data-active="false" aria-label="Отзыв 4" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="4" data-active="false" aria-label="Отзыв 5" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="5" data-active="false" aria-label="Отзыв 6" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="6" data-active="false" aria-label="Отзыв 7" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="7" data-active="false" aria-label="Отзыв 8" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="8" data-active="false" aria-label="Отзыв 9" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="9" data-active="false" aria-label="Отзыв 10" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="10" data-active="false" aria-label="Отзыв 11" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="11" data-active="false" aria-label="Отзыв 12" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="12" data-active="false" aria-label="Отзыв 13" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            <button type="button" data-slide-to="13" data-active="false" aria-label="Отзыв 14" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
-            </div>
-            <div class="flex items-center justify-between w-full max-w-xs sm:hidden pt-1">
-              <button type="button" id="review-prev-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">← Назад</button>
-              <span class="text-[11px] text-muted">свайпайте фото</span>
-              <button type="button" id="review-next-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">Далее →</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
   </main>
 
   <!-- Footer -->
