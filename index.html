@@ -1,0 +1,1639 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Потапов Георгий — Репетитор по русскому языку (ОГЭ и ЕГЭ на высокий балл)</title>
+  <meta name="description" content="Онлайн-подготовка к ОГЭ и ЕГЭ по русскому языку с Потаповым Георгием. Опыт 5 лет, рейтинг 5,0 на Авито (14 отзывов), упор на сочинение и изложение. Цены от 500 ₽." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://georgerusrep.vercel.app" />
+  <meta property="og:title" content="Потапов Георгий — Репетитор по русскому языку (ОГЭ и ЕГЭ)" />
+  <meta property="og:description" content="Онлайн-подготовка к ОГЭ и ЕГЭ 2027. Опыт 5 лет, 5,0 на Авито, индивидуальная программа, отчёты для родителей. Цены от 500 ₽." />
+  <meta property="og:image" content="https://georgerusrep.vercel.app/img/portrait.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            paper: '#FAF9F6',
+            ink: '#171717',
+            muted: '#5C5B57',
+            borderline: '#E6E2DA',
+            accent: '#A63429',
+            'accent-dark': '#8A281E',
+            'accent-soft': '#F8ECEA',
+            avito: '#1F8A56',
+            'avito-soft': '#E9F5EE'
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF9F6;
+      color: #171717;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .card-hover {
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 30px -12px rgba(23, 23, 23, 0.1);
+      border-color: #D5CFC3;
+    }
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.28s ease;
+    }
+    .faq-item[data-open="true"] .faq-content {
+      max-height: 320px;
+    }
+    .faq-item[data-open="true"] .faq-chevron {
+      transform: rotate(180deg);
+    }
+    .faq-chevron {
+      transition: transform 0.22s ease;
+    }
+    .tab-btn[aria-selected="true"] {
+      background-color: #171717;
+      color: #FFFFFF;
+      border-color: #171717;
+    }
+    .modal-backdrop {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .modal-backdrop.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+    .modal-panel {
+      transform: translateY(16px) scale(0.98);
+      transition: transform 0.22s ease;
+    }
+    .modal-backdrop.open .modal-panel {
+      transform: translateY(0) scale(1);
+    }
+    .toast {
+      transform: translateY(16px);
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+    }
+    .toast.show {
+      transform: translateY(0);
+      opacity: 1;
+    }
+    .reviews-track {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+    }
+    .reviews-track::-webkit-scrollbar {
+      display: none;
+    }
+    .review-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+    }
+    .carousel-dot {
+      transition: all 0.2s ease;
+    }
+    .carousel-dot[data-active="true"] {
+      width: 22px;
+      background-color: #A63429;
+    }
+  </style>
+</head>
+<body class="bg-paper text-ink selection:bg-accent selection:text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-borderline">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-2.5 shrink-0 group">
+        <span class="w-9 h-9 rounded-lg bg-ink text-white flex items-center justify-center font-editorial font-bold text-lg group-hover:bg-accent transition-colors">Р</span>
+        <div class="leading-tight">
+          <div class="font-semibold text-sm text-ink tracking-tight">Русский язык</div>
+          <div class="text-[11px] text-muted">ОГЭ · ЕГЭ · высокий балл</div>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-6 text-sm text-muted font-medium">
+        <a href="#advantages" class="hover:text-ink transition-colors">Преимущества</a>
+        <a href="#process" class="hover:text-ink transition-colors">Как проходят уроки</a>
+        <a href="#programs" class="hover:text-ink transition-colors">Направления</a>
+        <a href="#pricing" class="hover:text-ink transition-colors">Прайс-лист</a>
+        <a href="#request" class="hover:text-ink transition-colors">Оставить заявку</a>
+        <a href="#reviews" class="hover:text-ink transition-colors">Отзывы</a>
+        <a href="#faq" class="hover:text-ink transition-colors">Вопросы</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <button type="button" data-open-modal="true" class="hidden sm:inline-flex items-center gap-2 bg-accent hover:bg-accent-dark text-white text-sm font-medium px-4 py-2 rounded-lg transition-colors cursor-pointer whitespace-nowrap">
+          <span>Скидка 10%</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </button>
+        <button type="button" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" class="md:hidden p-2 rounded-lg border border-borderline bg-white text-ink hover:bg-paper transition-colors">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile nav -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-borderline bg-white px-4 py-3 space-y-1 shadow-lg">
+      <a href="#advantages" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Преимущества</a>
+      <a href="#process" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Как проходят уроки</a>
+      <a href="#programs" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Направления</a>
+      <a href="#pricing" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Прайс-лист</a>
+      <a href="#request" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Оставить заявку</a>
+      <a href="#reviews" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Отзывы</a>
+      <a href="#faq" class="mobile-link block px-3 py-2 rounded-lg text-sm font-medium text-ink hover:bg-paper">Вопросы</a>
+      <button type="button" data-open-modal="true" class="mobile-link w-full mt-2 bg-accent text-white text-sm font-medium px-4 py-2.5 rounded-lg">
+        Получить скидку 10%
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative pt-10 pb-14 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24 overflow-hidden">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left column -->
+          <div class="lg:col-span-7 space-y-6">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-avito-soft text-avito text-xs font-semibold border border-avito/20">
+                <i data-lucide="star" class="w-3.5 h-3.5 fill-avito text-avito"></i>
+                5,0 · 14 отзывов на Авито
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-ink text-xs font-medium border border-borderline">
+                <i data-lucide="shield-check" class="w-3.5 h-3.5 text-avito"></i>
+                Профиль проверен на Авито
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-accent-soft text-accent text-xs font-semibold border border-accent/20">
+                <i data-lucide="award" class="w-3.5 h-3.5"></i>
+                Мой балл ЕГЭ по русскому: 94
+              </span>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white text-muted text-xs font-medium border border-borderline">
+                <i data-lucide="laptop" class="w-3.5 h-3.5"></i>
+                Онлайн · Казань
+              </span>
+            </div>
+
+            <h1 class="font-editorial text-3xl sm:text-4xl lg:text-[46px] font-bold tracking-tight text-ink" style="line-height: 1.38;">
+              Подготовка к ОГЭ и ЕГЭ по русскому языку: <span class="text-accent italic font-medium">успешный путь</span> к&nbsp;высоким баллам
+            </h1>
+
+            <p class="text-base sm:text-lg text-muted leading-relaxed max-w-xl">
+              Помогаю ученикам 9–11 классов системно устранить пробелы, освоить написание сочинения и изложения, уверенно сдать экзамены и поступить в ведущие вузы страны.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-3 pt-1">
+              <button type="button" data-open-modal="true" class="inline-flex items-center gap-2 bg-ink hover:bg-accent text-white font-medium text-sm sm:text-base px-6 py-3.5 rounded-xl transition-colors cursor-pointer shadow-sm">
+                <span>Записаться со скидкой 10%</span>
+                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+              </button>
+              <a href="https://t.me/Georgepotig" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-paper text-ink font-medium text-sm sm:text-base px-5 py-3.5 rounded-xl border border-borderline transition-colors">
+                <i data-lucide="send" class="w-4 h-4 text-accent"></i>
+                <span>Telegram</span>
+              </a>
+              <a href="https://www.avito.ru/kazan/predlozheniya_uslug/repetitor_po_russkomu_yazyku_oge_i_ege_2546893811?utm_campaign=native&utm_medium=item_page_ios&utm_source=soc_sharing_seller" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-paper text-ink font-medium text-sm sm:text-base px-5 py-3.5 rounded-xl border border-borderline transition-colors">
+                <i data-lucide="external-link" class="w-4 h-4 text-avito"></i>
+                <span>Авито</span>
+              </a>
+            </div>
+
+            <!-- Compact key stats -->
+            <div class="grid grid-cols-3 gap-4 pt-5 border-t border-borderline max-w-lg">
+              <div>
+                <div class="font-editorial text-2xl sm:text-3xl font-bold text-ink">5 лет</div>
+                <div class="text-xs sm:text-sm text-muted mt-0.5">опыта ОГЭ и ЕГЭ</div>
+              </div>
+              <div>
+                <div class="font-editorial text-2xl sm:text-3xl font-bold text-ink">60 мин</div>
+                <div class="text-xs sm:text-sm text-muted mt-0.5">длительность урока</div>
+              </div>
+              <div>
+                <div class="font-editorial text-2xl sm:text-3xl font-bold text-ink">07–23</div>
+                <div class="text-xs sm:text-sm text-muted mt-0.5">в будни, Пн–Пт</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right column: Portrait -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-sm lg:max-w-none">
+              <div class="relative rounded-2xl overflow-hidden border border-borderline bg-white shadow-xl">
+                <div class="aspect-[4/5] w-full overflow-hidden bg-ink/5">
+                  <img
+                    src="img/portrait.jpg"
+                    alt="Потапов Георгий — репетитор по русскому языку"
+                    class="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div class="p-4 sm:p-5 bg-white border-t border-borderline flex items-center justify-between gap-3">
+                  <div>
+                    <div class="font-semibold text-base text-ink">Потапов Георгий</div>
+                    <div class="text-xs text-muted mt-0.5">Русский язык · Индивидуально и в группах</div>
+                    <div class="text-xs text-ink mt-2 leading-relaxed">Высшее техническое образование: КНИТУ-КАИ им. А.&nbsp;Н.&nbsp;Туполева, бакалавриат 27.03.04 «Управление в технических системах», 2022–2026</div>
+                  </div>
+
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="py-4 sm:py-6">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-ink text-white rounded-2xl p-6 sm:p-8 lg:p-10 relative overflow-hidden">
+          <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2 max-w-2xl">
+              <div class="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-amber-300">
+                <i data-lucide="gift" class="w-4 h-4"></i>
+                Подарок для новых учеников
+              </div>
+              <h2 class="font-editorial text-2xl sm:text-3xl font-bold leading-snug">
+                Скидка 10% на первое занятие и бесплатная консультация
+              </h2>
+              <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
+                Напишите в чат Авито кодовое слово <span class="text-white font-semibold">«СКИДКА»</span> — отвечу на все вопросы по подготовке к ОГЭ и ЕГЭ и помогу подобрать план занятий.
+              </p>
+            </div>
+            <div class="flex flex-col sm:flex-row lg:flex-col items-stretch sm:items-center lg:items-end gap-3 shrink-0">
+              <button type="button" id="copy-promo-btn" class="inline-flex items-center justify-center gap-2.5 bg-white text-ink hover:bg-amber-50 font-semibold text-sm px-5 py-3.5 rounded-xl transition-colors cursor-pointer whitespace-nowrap">
+                <span class="tracking-wide">СКИДКА</span>
+                <i data-lucide="copy" class="w-4 h-4 text-accent"></i>
+              </button>
+              <button type="button" data-open-modal="true" class="text-xs text-neutral-300 hover:text-white underline underline-offset-4 cursor-pointer text-center">
+                Сформировать готовое сообщение →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Advantages -->
+    <section id="advantages" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-10 sm:mb-12">
+          <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Почему выбирают именно меня</div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+            Системная подготовка без лишней воды
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Card 1 -->
+          <div class="bg-white border border-borderline rounded-2xl p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-5">
+                <i data-lucide="target" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-semibold text-lg text-ink mb-2">Опыт 5 лет и требования 2027 года</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Специализируюсь именно на подготовке к ОГЭ и ЕГЭ, знаю все подводные камни экзаменов и актуальные требования ОГЭ и ЕГЭ 2027 года.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white border border-borderline rounded-2xl p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-5">
+                <i data-lucide="bar-chart-3" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-semibold text-lg text-ink mb-2">Индивидуальный подход</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Для каждого ученика разрабатываю персонализированную программу: сначала выявляем пробелы, затем последовательно и системно их устраняем.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white border border-borderline rounded-2xl p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-5">
+                <i data-lucide="pen-tool" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-semibold text-lg text-ink mb-2">Упор на важные задания</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Особое внимание уделяю сочинению (задание 27 на ЕГЭ) и изложению (ОГЭ) — это ключевые элементы для получения дополнительных баллов.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="bg-white border border-borderline rounded-2xl p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="w-11 h-11 rounded-xl bg-accent-soft text-accent flex items-center justify-center mb-5">
+                <i data-lucide="monitor-smartphone" class="w-5 h-5"></i>
+              </div>
+              <h3 class="font-semibold text-lg text-ink mb-2">Удобный онлайн-формат</h3>
+              <p class="text-sm text-muted leading-relaxed">
+                Занятия проходят на современной интерактивной платформе, все учебные материалы и конспекты предоставляются в электронном виде.
+              </p>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="bg-white border border-borderline rounded-2xl p-6 card-hover flex flex-col justify-between md:col-span-2 lg:col-span-2">
+            <div class="flex flex-col sm:flex-row sm:items-start gap-5">
+              <div class="w-11 h-11 rounded-xl bg-avito-soft text-avito flex items-center justify-center shrink-0">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-lg text-ink mb-2">Регулярная обратная связь для родителей</h3>
+                <p class="text-sm text-muted leading-relaxed max-w-2xl">
+                  Родители всегда в курсе успехов: по итогам каждого месяца вы получаете отчёт о прогрессе ребёнка, а каждые два месяца мы проводим срез знаний, чтобы объективно оценить усвоение материала и скорректировать подготовку.
+                </p>
+                <div class="flex flex-wrap gap-2 mt-4">
+                  <span class="px-3 py-1 rounded-full bg-paper border border-borderline text-xs font-medium text-ink">Ежемесячный отчёт</span>
+                  <span class="px-3 py-1 rounded-full bg-paper border border-borderline text-xs font-medium text-ink">Срез знаний раз в 2 месяца</span>
+                  <span class="px-3 py-1 rounded-full bg-paper border border-borderline text-xs font-medium text-ink">Подготовка без стресса</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How Lessons Work -->
+    <section id="process" class="py-16 sm:py-20 bg-white border-y border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div class="lg:col-span-5 space-y-5">
+            <div class="text-xs font-semibold uppercase tracking-widest text-accent">Как проходят уроки</div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+              60 минут концентрированной практики и понятной теории
+            </h2>
+            <p class="text-sm sm:text-base text-muted leading-relaxed">
+              Мы занимаемся онлайн с использованием проверенных инструментов — обучение остаётся живым, наглядным и комфортным для школьника.
+            </p>
+
+            <div class="pt-2">
+              <div class="text-xs font-semibold uppercase tracking-wider text-muted mb-3">Инструменты на занятиях</div>
+              <div class="flex flex-wrap gap-2">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-paper border border-borderline text-xs font-medium text-ink">
+                  <i data-lucide="file-text" class="w-3.5 h-3.5 text-accent"></i> Google Docs
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-paper border border-borderline text-xs font-medium text-ink">
+                  <i data-lucide="send" class="w-3.5 h-3.5 text-accent"></i> Telegram
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-paper border border-borderline text-xs font-medium text-ink">
+                  <i data-lucide="sparkles" class="w-3.5 h-3.5 text-accent"></i> Интерактивные приложения
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-paper border border-borderline text-xs font-medium text-ink">
+                  <i data-lucide="book-open" class="w-3.5 h-3.5 text-accent"></i> Реальные задания из КИМов
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="flex gap-4 p-5 rounded-2xl bg-paper border border-borderline">
+              <span class="w-9 h-9 rounded-full bg-ink text-white font-semibold text-sm flex items-center justify-center shrink-0">01</span>
+              <div>
+                <h3 class="font-semibold text-base text-ink">Диагностика и план</h3>
+                <p class="text-sm text-muted mt-1 leading-relaxed">
+                  На старте выявляем сильные стороны и пробелы, после чего собираем персональную программу под цель ученика и формат экзамена.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-5 rounded-2xl bg-paper border border-borderline">
+              <span class="w-9 h-9 rounded-full bg-ink text-white font-semibold text-sm flex items-center justify-center shrink-0">02</span>
+              <div>
+                <h3 class="font-semibold text-base text-ink">Теория + практика на КИМах (60 минут)</h3>
+                <p class="text-sm text-muted mt-1 leading-relaxed">
+                  Разбираем правила, сразу отрабатываем их на реальных заданиях из экзаменационных вариантов и изучаем чёткие алгоритмы написания сочинений и изложения.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-5 rounded-2xl bg-paper border border-borderline">
+              <span class="w-9 h-9 rounded-full bg-ink text-white font-semibold text-sm flex items-center justify-center shrink-0">03</span>
+              <div>
+                <h3 class="font-semibold text-base text-ink">Домашнее задание после каждого урока</h3>
+                <p class="text-sm text-muted mt-1 leading-relaxed">
+                  Закрепляем пройденные темы на практике, чтобы правила доводились до автоматизма, а сложные формулировки не пугали на экзамене.
+                </p>
+              </div>
+            </div>
+
+            <div class="flex gap-4 p-5 rounded-2xl bg-paper border border-borderline">
+              <span class="w-9 h-9 rounded-full bg-accent text-white font-semibold text-sm flex items-center justify-center shrink-0">04</span>
+              <div>
+                <h3 class="font-semibold text-base text-ink">Срез знаний раз в 2 месяца и отчёт родителям</h3>
+                <p class="text-sm text-muted mt-1 leading-relaxed">
+                  Проверяем усвоение материала каждые два месяца и ежемесячно отправляем родителям отчёт о прогрессе — ребёнок идёт на экзамен уверенно и без стресса.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Programs Tabs -->
+    <section id="programs" class="py-16 sm:py-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-8">
+          <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Направления подготовки</div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+            Выберите программу под свой класс и задачу
+          </h2>
+        </div>
+
+        <div role="tablist" aria-label="Направления подготовки" class="flex flex-wrap gap-2 mb-6">
+          <button type="button" role="tab" aria-selected="true" data-tab="oge" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-medium border border-borderline bg-white text-ink hover:border-ink transition-colors cursor-pointer">
+            ОГЭ · 9 класс
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab="ege" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-medium border border-borderline bg-white text-ink hover:border-ink transition-colors cursor-pointer">
+            ЕГЭ · 11 класс (экзамен)
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab="grade10" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-medium border border-borderline bg-white text-ink hover:border-ink transition-colors cursor-pointer">
+            ЕГЭ · 10 класс (плавный старт)
+          </button>
+          <button type="button" role="tab" aria-selected="false" data-tab="school" class="tab-btn px-4 py-2.5 rounded-xl text-sm font-medium border border-borderline bg-white text-ink hover:border-ink transition-colors cursor-pointer">
+            9–11 классы и вуз
+          </button>
+        </div>
+
+        <div id="program-card" class="bg-white border border-borderline rounded-2xl p-6 sm:p-8 shadow-sm">
+          <!-- Populated dynamically by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-16 sm:py-20 bg-white border-y border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl">
+            <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Прайс-лист</div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+              Прозрачные цены на занятия
+            </h2>
+            <p class="text-sm sm:text-base text-muted mt-2">
+              Актуальная стоимость из объявления на Авито. Занятия индивидуальные и групповые.
+            </p>
+          </div>
+
+          <!-- Interactive Discount Toggle -->
+          <label class="inline-flex items-center gap-3 px-4 py-3 rounded-xl bg-paper border border-borderline cursor-pointer select-none shrink-0">
+            <input type="checkbox" id="discount-toggle" class="sr-only peer" checked />
+            <div class="relative w-11 h-6 bg-neutral-300 peer-checked:bg-accent rounded-full transition-colors after:content-[''] after:absolute after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:h-5 after:w-5 after:transition-transform peer-checked:after:translate-x-5"></div>
+            <div class="text-sm">
+              <div class="font-semibold text-ink">Цена со скидкой</div>
+              <div class="text-[11px] text-muted">на первое занятие</div>
+            </div>
+          </label>
+        </div>
+
+        <div class="bg-paper border border-borderline rounded-2xl overflow-hidden">
+          <div id="price-list-rows" class="divide-y divide-borderline">
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Подготовка к ОГЭ</div><div class="text-xs text-muted mt-0.5">9 класс · изложение, тест, сочинение</div></div><div class="font-bold text-base sm:text-lg text-ink">1 400 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Подготовка к ЕГЭ</div><div class="text-xs text-muted mt-0.5">10–11 классы · тест и задание 27</div></div><div class="font-bold text-base sm:text-lg text-ink">от 1 400 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Подготовка к экзамену в вузе</div><div class="text-xs text-muted mt-0.5">Индивидуальный разбор тем</div></div><div class="font-bold text-base sm:text-lg text-ink">1 400 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Повышение успеваемости</div><div class="text-xs text-muted mt-0.5">Устранение пробелов по программе</div></div><div class="font-bold text-base sm:text-lg text-ink">1 400 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Подготовка к контрольной или самостоятельной</div><div class="text-xs text-muted mt-0.5">Точечный разбор перед проверкой</div></div><div class="font-bold text-base sm:text-lg text-ink">1 400 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Помощь с решением задач</div><div class="text-xs text-muted mt-0.5">Оперативный разбор заданий</div></div><div class="font-bold text-base sm:text-lg text-ink">от 500 ₽</div></div>
+            <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white flex flex-col sm:flex-row sm:items-center justify-between gap-3"><div><div class="font-semibold text-sm sm:text-base text-ink">Помощь с домашней работой</div><div class="text-xs text-muted mt-0.5">Объяснение и закрепление материала</div></div><div class="font-bold text-base sm:text-lg text-ink">от 500 ₽</div></div>
+          </div>
+        </div>
+
+
+      </div>
+    </section>
+
+    <!-- On-Page Request Form -->
+    <section id="request" class="py-16 sm:py-20 bg-paper border-t border-borderline">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+          <div class="lg:col-span-5 space-y-4">
+            <div class="text-xs font-semibold uppercase tracking-widest text-accent">Онлайн-заявка</div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+              Оставьте заявку — детали сразу придут в Telegram
+            </h2>
+            <p class="text-sm sm:text-base text-muted leading-relaxed">
+              Выберите нужное направление, формат и удобное время. После нажатия кнопки заявка отправляется Георгию в Telegram (если автоотправка недоступна, откроется чат с готовым текстом).
+            </p>
+            <div class="space-y-2.5 pt-2 text-sm text-ink">
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-avito-soft text-avito flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                <span>Укажите имя, контакт и выберите услугу</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-avito-soft text-avito flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                <span>Выберите удобное время и формат занятий</span>
+              </div>
+              <div class="flex items-center gap-2.5">
+                <span class="w-6 h-6 rounded-full bg-avito-soft text-avito flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                <span>Нажмите кнопку — заявка сформируется для Telegram</span>
+              </div>
+            </div>
+            <div id="recent-request-box" class="hidden mt-4 p-4 rounded-xl bg-avito-soft border border-avito/20 text-xs sm:text-sm text-ink space-y-1">
+              <div class="font-semibold text-avito">✓ Заявка сформирована и готова к отправке</div>
+              <div id="recent-request-summary" class="text-muted"></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 bg-white border border-borderline rounded-2xl p-6 sm:p-8 shadow-sm">
+            <form id="inline-request-form" class="space-y-4" novalidate>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inline-name" class="block text-xs font-semibold text-ink mb-1.5">Ваше имя *</label>
+                  <input type="text" id="inline-name" placeholder="Например, Анна (мама)" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+                </div>
+                <div>
+                  <label for="inline-contact" class="block text-xs font-semibold text-ink mb-1.5">Телефон или @Telegram *</label>
+                  <input type="text" id="inline-contact" placeholder="+7 999 000-00-00 или @username" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inline-service" class="block text-xs font-semibold text-ink mb-1.5">Направление</label>
+                  <select id="inline-service" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+                    <!-- Populated by JS -->
+                  </select>
+                </div>
+                <div>
+                  <label for="inline-format" class="block text-xs font-semibold text-ink mb-1.5">Формат занятий</label>
+                  <select id="inline-format" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+                    <option value="индивидуально">Индивидуально</option>
+                    <option value="в группе">В группе</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="inline-grade" class="block text-xs font-semibold text-ink mb-1.5">Класс / курс</label>
+                  <input type="text" id="inline-grade" placeholder="Например, 9 или 11 класс" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+                </div>
+                <div>
+                  <label for="inline-time" class="block text-xs font-semibold text-ink mb-1.5">Удобное время (Пн–Пт)</label>
+                  <select id="inline-time" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+                    <option value="любое (07:00–23:00)">Любое (07:00–23:00)</option>
+                    <option value="утро (07:00–12:00)">Утро (07:00–12:00)</option>
+                    <option value="день (12:00–17:00)">День (12:00–17:00)</option>
+                    <option value="вечер (17:00–23:00)">Вечер (17:00–23:00)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label for="inline-comment" class="block text-xs font-semibold text-ink mb-1.5">Комментарий или цель (необязательно)</label>
+                <input type="text" id="inline-comment" placeholder="Например, сдать на высокий балл, нужно подтянуть задание 27" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+              </div>
+
+              <label class="flex items-center gap-2.5 p-3.5 rounded-xl bg-accent-soft/70 border border-accent/20 cursor-pointer select-none">
+                <input type="checkbox" id="inline-promo" checked class="w-4 h-4 accent-accent rounded" />
+                <span class="text-xs sm:text-sm text-ink">
+                  Применить <strong>скидку 10%</strong> на первое занятие
+                </span>
+              </label>
+
+              <label class="flex items-start gap-2.5 text-xs text-muted cursor-pointer select-none">
+                <input type="checkbox" id="inline-consent" class="w-4 h-4 mt-0.5 accent-accent rounded shrink-0" />
+                <span>Я согласен на обработку персональных данных в соответствии с <button type="button" data-open-privacy="true" class="underline underline-offset-2 text-ink hover:text-accent cursor-pointer">политикой конфиденциальности</button>.</span>
+              </label>
+
+              <input type="text" id="inline-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
+
+              <p id="inline-error" class="hidden text-xs font-medium text-accent bg-accent-soft border border-accent/20 rounded-lg px-3 py-2"></p>
+
+              <div class="flex flex-col sm:flex-row gap-3 pt-1">
+                <button type="submit" class="flex-1 inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold text-sm px-6 py-3.5 rounded-xl transition-colors cursor-pointer shadow-sm">
+                  <i data-lucide="send" class="w-4 h-4"></i>
+                  <span>Отправить заявку в Telegram</span>
+                </button>
+                <button type="button" id="inline-copy-btn" class="inline-flex items-center justify-center gap-2 bg-paper hover:bg-ink hover:text-white text-ink font-medium text-sm px-5 py-3.5 rounded-xl border border-borderline transition-colors cursor-pointer">
+                  <i data-lucide="copy" class="w-4 h-4"></i>
+                  <span>Скопировать текст</span>
+                </button>
+              </div>
+              <div id="inline-price-hint" class="text-xs text-muted text-right"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-14 sm:py-20 bg-white border-t border-borderline">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+          <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Частые вопросы</div>
+          <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+            Всё, что важно знать перед стартом
+          </h2>
+        </div>
+
+        <div class="space-y-3" id="faq-list">
+          <div class="faq-item bg-paper border border-borderline rounded-xl" data-open="true">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="font-semibold text-sm sm:text-base text-ink">Сколько длится занятие и как оно устроено?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-muted shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="px-5 pb-4 text-sm text-muted leading-relaxed">
+                Каждое занятие длится 60 минут. Мы разбираем теорию, практикуемся на реальных заданиях из КИМов и изучаем алгоритмы написания сочинений и изложения. После урока даётся домашнее задание.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-paper border border-borderline rounded-xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="font-semibold text-sm sm:text-base text-ink">Какие платформы используются для онлайн-уроков?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-muted shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="px-5 pb-4 text-sm text-muted leading-relaxed">
+                Занятия проходят удалённо на интерактивной платформе с использованием Google Docs, Telegram и интерактивных приложений. Все материалы предоставляются в электронном виде.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-paper border border-borderline rounded-xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="font-semibold text-sm sm:text-base text-ink">Как родители отслеживают прогресс ребёнка?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-muted shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="px-5 pb-4 text-sm text-muted leading-relaxed">
+                По итогам каждого месяца родители получают отчёт о прогрессе. Кроме того, каждые два месяца мы проводим срез знаний для проверки усвоенного материала.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item bg-paper border border-borderline rounded-xl" data-open="false">
+            <button type="button" class="faq-trigger w-full px-5 py-4 text-left flex items-center justify-between gap-4 cursor-pointer">
+              <span class="font-semibold text-sm sm:text-base text-ink">Учитываются ли актуальные требования ОГЭ и ЕГЭ 2027 года?</span>
+              <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-muted shrink-0"></i>
+            </button>
+            <div class="faq-content">
+              <div class="px-5 pb-4 text-sm text-muted leading-relaxed">
+                Да, я специализируюсь именно на подготовке к ОГЭ и ЕГЭ, знаю подводные камни экзаменов и актуальные требования экзаменов 2027 года.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Carousel Section -->
+    <section id="reviews" class="py-16 sm:py-20 bg-paper border-t border-borderline">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-widest text-accent mb-2">Реальные впечатления</div>
+            <h2 class="font-editorial text-3xl sm:text-4xl font-bold text-ink tracking-tight">
+              Отзывы
+            </h2>
+            <p class="text-sm sm:text-base text-muted mt-1.5">
+              Скриншоты из Авито и переписок в Telegram — листайте свайпом или стрелками.
+            </p>
+          </div>
+          <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-white border border-borderline text-sm font-semibold text-ink shrink-0 self-start sm:self-auto">
+            <i data-lucide="star" class="w-4 h-4 fill-avito text-avito"></i>
+            <span>5,0</span>
+            <span class="text-borderline">|</span>
+            <span id="review-counter" class="tabular-nums text-muted font-medium">1 / 14</span>
+          </div>
+        </div>
+
+        <div class="relative bg-white border border-borderline rounded-2xl overflow-hidden shadow-sm">
+          <!-- Left / Right Arrow Controls -->
+          <button type="button" id="review-prev-btn" aria-label="Предыдущий отзыв" class="hidden sm:flex absolute left-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button type="button" id="review-next-btn" aria-label="Следующий отзыв" class="hidden sm:flex absolute right-3 top-1/2 -translate-y-1/2 z-10 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-ink shadow-md border border-borderline items-center justify-center transition-all cursor-pointer">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+
+          <!-- Swipeable dark stage for crisp dark-mode screenshots -->
+          <div id="reviews-track" class="reviews-track bg-[#141416] cursor-grab active:cursor-grabbing" tabindex="0" aria-label="Карусель отзывов">
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-01.jpg"
+                  alt="Отзыв ученика #1 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-02.jpg"
+                  alt="Отзыв ученика #2 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-03.jpg"
+                  alt="Отзыв ученика #3 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-04.jpg"
+                  alt="Отзыв ученика #4 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-05.jpg"
+                  alt="Отзыв ученика #5 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-06.jpg"
+                  alt="Отзыв ученика #6 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-07.jpg"
+                  alt="Отзыв ученика #7 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-08.jpg"
+                  alt="Отзыв ученика #8 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-09.jpg"
+                  alt="Отзыв ученика #9 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-10.jpg"
+                  alt="Отзыв ученика #10 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-11.jpg"
+                  alt="Отзыв ученика #11 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-12.jpg"
+                  alt="Отзыв ученика #12 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-13.jpg"
+                  alt="Отзыв ученика #13 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+              <div class="review-slide flex items-center justify-center px-3 py-5 sm:px-8 sm:py-6 select-none">
+                <img
+                  src="img/review-14.jpg"
+                  alt="Отзыв ученика #14 о занятиях с Потаповым Георгием"
+                  loading="lazy"
+                  draggable="false"
+                  class="max-h-[480px] sm:max-h-[540px] w-auto max-w-full rounded-xl object-contain shadow-lg"
+                />
+              </div>
+          </div>
+
+          <!-- Instagram-style dots & swipe hint -->
+          <div class="px-4 py-4 bg-white border-t border-borderline flex flex-col items-center gap-2.5">
+            <div id="reviews-dots" class="flex flex-wrap items-center justify-center gap-1.5">
+            <button type="button" data-slide-to="0" data-active="true" aria-label="Отзыв 1" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="1" data-active="false" aria-label="Отзыв 2" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="2" data-active="false" aria-label="Отзыв 3" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="3" data-active="false" aria-label="Отзыв 4" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="4" data-active="false" aria-label="Отзыв 5" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="5" data-active="false" aria-label="Отзыв 6" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="6" data-active="false" aria-label="Отзыв 7" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="7" data-active="false" aria-label="Отзыв 8" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="8" data-active="false" aria-label="Отзыв 9" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="9" data-active="false" aria-label="Отзыв 10" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="10" data-active="false" aria-label="Отзыв 11" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="11" data-active="false" aria-label="Отзыв 12" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="12" data-active="false" aria-label="Отзыв 13" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            <button type="button" data-slide-to="13" data-active="false" aria-label="Отзыв 14" class="carousel-dot h-2 w-2 rounded-full bg-borderline hover:bg-muted cursor-pointer"></button>
+            </div>
+            <div class="flex items-center justify-between w-full max-w-xs sm:hidden pt-1">
+              <button type="button" id="review-prev-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">← Назад</button>
+              <span class="text-[11px] text-muted">свайпайте фото</span>
+              <button type="button" id="review-next-mobile" class="text-xs font-medium text-ink px-3 py-1.5 rounded-lg border border-borderline bg-paper">Далее →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-paper border-t border-borderline py-8">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-muted">
+      <div>Репетитор по русскому языку · Подготовка к ОГЭ и ЕГЭ (9–11 классы)</div>
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="https://t.me/Georgepotig" target="_blank" rel="noopener noreferrer" class="hover:text-ink underline underline-offset-4 transition-colors">Telegram: @Georgepotig</a>
+        <a href="https://www.avito.ru/kazan/predlozheniya_uslug/repetitor_po_russkomu_yazyku_oge_i_ege_2546893811?utm_campaign=native&utm_medium=item_page_ios&utm_source=soc_sharing_seller" target="_blank" rel="noopener noreferrer" class="hover:text-ink underline underline-offset-4 transition-colors">Объявление на Авито</a>
+        <button type="button" data-open-privacy="true" class="hover:text-ink underline underline-offset-4 transition-colors cursor-pointer">Политика конфиденциальности</button>
+        <span>Казань · Онлайн · Пн–Пт, 07:00–23:00</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Message Builder Modal -->
+  <div id="booking-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel bg-white border border-borderline rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden max-h-[92vh] flex flex-col">
+      <div class="px-6 py-4 border-b border-borderline flex items-center justify-between gap-4 bg-paper">
+        <div>
+          <h3 id="modal-title" class="font-editorial text-xl font-bold text-ink">Оформить заявку</h3>
+          <p class="text-xs text-muted mt-0.5">Заполните поля и отправьте заявку Георгию в Telegram</p>
+        </div>
+        <button type="button" id="close-modal-btn" aria-label="Закрыть" class="p-2 rounded-lg text-muted hover:text-ink hover:bg-white transition-colors cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+
+      <form id="modal-request-form" class="p-6 space-y-3.5 overflow-y-auto" novalidate>
+        <div class="grid sm:grid-cols-2 gap-3">
+          <div>
+            <label for="modal-name" class="block text-xs font-semibold text-ink mb-1">Ваше имя *</label>
+            <input type="text" id="modal-name" placeholder="Например, Анна" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+          </div>
+          <div>
+            <label for="modal-contact" class="block text-xs font-semibold text-ink mb-1">Телефон или @Telegram *</label>
+            <input type="text" id="modal-contact" placeholder="+7 999 000-00-00" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+          </div>
+        </div>
+
+        <div>
+          <label for="modal-service" class="block text-xs font-semibold text-ink mb-1">Направление</label>
+          <select id="modal-service" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+            <!-- Populated by JS -->
+          </select>
+        </div>
+
+        <div class="grid sm:grid-cols-3 gap-3">
+          <div>
+            <label for="modal-format" class="block text-xs font-semibold text-ink mb-1">Формат</label>
+            <select id="modal-format" class="w-full rounded-xl border border-borderline bg-paper px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+              <option value="индивидуально">Индивидуально</option>
+              <option value="в группе">В группе</option>
+            </select>
+          </div>
+          <div>
+            <label for="modal-grade" class="block text-xs font-semibold text-ink mb-1">Класс / курс</label>
+            <input type="text" id="modal-grade" placeholder="11 класс" class="w-full rounded-xl border border-borderline bg-paper px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+          </div>
+          <div>
+            <label for="modal-time" class="block text-xs font-semibold text-ink mb-1">Удобное время</label>
+            <select id="modal-time" class="w-full rounded-xl border border-borderline bg-paper px-3 py-2.5 text-sm text-ink focus:outline-none focus:border-accent">
+              <option value="любое (07:00–23:00)">Любое (07–23)</option>
+              <option value="утро (07:00–12:00)">Утро (07–12)</option>
+              <option value="день (12:00–17:00)">День (12–17)</option>
+              <option value="вечер (17:00–23:00)">Вечер (17–23)</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label for="modal-comment" class="block text-xs font-semibold text-ink mb-1">Комментарий или цель (необязательно)</label>
+          <input type="text" id="modal-comment" placeholder="Например, хотим сдать сочинение на высокий балл" class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-sm text-ink focus:outline-none focus:border-accent" />
+        </div>
+
+        <label class="flex items-center gap-2.5 p-3 rounded-xl bg-accent-soft/70 border border-accent/20 cursor-pointer select-none">
+          <input type="checkbox" id="modal-promo" checked class="w-4 h-4 accent-accent rounded" />
+          <span class="text-xs sm:text-sm text-ink">
+            Применить <strong>скидку 10%</strong> на первое занятие
+          </span>
+        </label>
+
+        <div>
+          <div class="flex items-center justify-between mb-1">
+            <label for="modal-preview" class="text-xs font-semibold text-ink">Что уйдёт в Telegram</label>
+            <span id="modal-price-hint" class="text-xs font-medium text-accent"></span>
+          </div>
+          <textarea id="modal-preview" rows="4" readonly class="w-full rounded-xl border border-borderline bg-paper px-3.5 py-2.5 text-xs sm:text-sm text-ink leading-relaxed resize-none focus:outline-none"></textarea>
+        </div>
+
+        <label class="flex items-start gap-2.5 text-xs text-muted cursor-pointer select-none">
+          <input type="checkbox" id="modal-consent" class="w-4 h-4 mt-0.5 accent-accent rounded shrink-0" />
+          <span>Я согласен на обработку персональных данных в соответствии с <button type="button" data-open-privacy="true" class="underline underline-offset-2 text-ink hover:text-accent cursor-pointer">политикой конфиденциальности</button>.</span>
+        </label>
+
+        <input type="text" id="modal-website" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none" />
+
+              <p id="modal-error" class="hidden text-xs font-medium text-accent bg-accent-soft border border-accent/20 rounded-lg px-3 py-2"></p>
+
+        <button type="submit" id="send-telegram-btn" class="w-full inline-flex items-center justify-center gap-2 bg-accent hover:bg-accent-dark text-white font-semibold text-sm px-5 py-3 rounded-xl transition-colors cursor-pointer shadow-sm">
+          <i data-lucide="send" class="w-4 h-4"></i>
+          <span>Отправить заявку в Telegram</span>
+        </button>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <button type="button" id="copy-message-btn" class="inline-flex items-center justify-center gap-1.5 bg-ink hover:bg-neutral-800 text-white font-medium text-xs sm:text-sm px-4 py-2.5 rounded-xl transition-colors cursor-pointer">
+            <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+            <span>Скопировать сообщение для Авито</span>
+          </button>
+          <a href="https://www.avito.ru/kazan/predlozheniya_uslug/repetitor_po_russkomu_yazyku_oge_i_ege_2546893811?utm_campaign=native&utm_medium=item_page_ios&utm_source=soc_sharing_seller" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-1.5 bg-avito-soft hover:bg-avito hover:text-white text-avito font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-xl border border-avito/20 transition-colors">
+            <span>Открыть Авито</span>
+            <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          </a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" class="modal-backdrop fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+    <div class="modal-panel bg-white border border-borderline rounded-2xl w-full max-w-lg shadow-2xl overflow-hidden max-h-[85vh] flex flex-col">
+      <div class="px-6 py-4 border-b border-borderline flex items-center justify-between gap-4 bg-paper">
+        <h3 id="privacy-title" class="font-editorial text-xl font-bold text-ink">Политика конфиденциальности</h3>
+        <button type="button" id="close-privacy-btn" aria-label="Закрыть" class="p-2 rounded-lg text-muted hover:text-ink hover:bg-white transition-colors cursor-pointer">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="p-6 space-y-3 text-xs sm:text-sm text-muted leading-relaxed overflow-y-auto">
+        <p><strong class="text-ink">1. Какие данные собираются:</strong> через форму заявки пользователь добровольно передаёт имя, контакт для связи (номер телефона или имя пользователя в Telegram), выбранное направление подготовки, класс/курс, удобное время и комментарий.</p>
+        <p><strong class="text-ink">2. Цель обработки:</strong> данные используются исключительно для обратной связи, консультации и согласования расписания занятий с репетитором Потаповым Георгием (в соответствии с требованиями 152-ФЗ «О персональных данных»).</p>
+        <p><strong class="text-ink">3. Передача данных:</strong> заявка доставляется репетитору через хостинг Vercel и мессенджер Telegram, серверы которых могут находиться за пределами России. Для рекламных рассылок данные не используются.</p>
+        <p><strong class="text-ink">4. Удаление данных:</strong> пользователь может в любой момент запросить удаление своих контактных данных, написав напрямую в Telegram.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] bg-ink text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-lg flex items-center gap-2">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-emerald-400"></i>
+    <span id="toast-text">Скопировано</span>
+  </div>
+
+  <script>
+    const SERVICES = [
+      { id: 'oge', title: 'Подготовка к ОГЭ', desc: '9 класс · изложение, тест, сочинение', price: 1400, prefix: '' },
+      { id: 'ege', title: 'Подготовка к ЕГЭ', desc: '10–11 классы · тест и задание 27', price: 1400, prefix: 'от ' },
+      { id: 'univ', title: 'Подготовка к экзамену в вузе', desc: 'Индивидуальный разбор тем', price: 1400, prefix: '' },
+      { id: 'perf', title: 'Повышение успеваемости', desc: 'Устранение пробелов по программе', price: 1400, prefix: '' },
+      { id: 'test', title: 'Подготовка к контрольной или самостоятельной', desc: 'Точечный разбор перед проверкой', price: 1400, prefix: '' },
+      { id: 'tasks', title: 'Помощь с решением задач', desc: 'Оперативный разбор заданий', price: 500, prefix: 'от ' },
+      { id: 'hw', title: 'Помощь с домашней работой', desc: 'Объяснение и закрепление материала', price: 500, prefix: 'от ' }
+    ];
+
+    const PROGRAMS = {
+      oge: {
+        badge: '9 класс',
+        title: 'Подготовка к ОГЭ по русскому языку',
+        summary: 'Системный разбор всех частей экзамена с акцентом на изложение и сочинение — ключевые блоки, приносящие максимум баллов.',
+        priceText: '1 400 ₽ / 60 мин',
+        discountText: '1 260 ₽ первое занятие',
+        serviceId: 'oge',
+        points: [
+          'Первичная диагностика пробелов и персональная программа',
+          'Особое внимание изложению (ОГЭ) и чётким алгоритмам написания',
+          'Практика на реальных заданиях из КИМов с домашней работой',
+          'Срез знаний каждые два месяца и ежемесячные отчёты родителям'
+        ]
+      },
+      ege: {
+        badge: '10–11 классы',
+        title: 'Подготовка к ЕГЭ на высокий балл',
+        summary: 'Целенаправленная подготовка к экзамену с учётом всех подводных камней и актуальных требований 2027 года. Особый упор — на сочинение (задание 27).',
+        priceText: 'от 1 400 ₽ / 60 мин',
+        discountText: 'от 1 260 ₽ первое занятие',
+        serviceId: 'ege',
+        points: [
+          'Актуальные требования ЕГЭ 2027 года',
+          'Детальная проработка сочинения (задание 27) по критериям',
+          'Разбор теории и тренировка на реальных вариантах КИМов',
+          'Поддержка уверенности и сдача экзамена без лишнего стресса'
+        ]
+      },
+      grade10: {
+        badge: 'Индивидуальные занятия',
+        title: 'Репетитор по русскому языку для 10 класса',
+        summary: 'Спокойный старт подготовки к ЕГЭ за год до экзамена: закрываем пробелы прошлых лет и закладываем прочную базу на высокий балл.',
+        priceText: 'от 1 400 ₽ / 60 мин',
+        discountText: 'от 1 260 ₽ первое занятие',
+        serviceId: 'ege',
+        points: [
+          'Гибкий индивидуальный темп без спешки и перегруза',
+          'Системное устранение пробелов по орфографии и пунктуации',
+          'Постепенное освоение структуры сочинения формата ЕГЭ',
+          'Удобный онлайн-формат: Google Docs, Telegram, интерактив'
+        ]
+      },
+      school: {
+        badge: '9–11 классы и вуз',
+        title: 'Повышение успеваемости и помощь по предмету',
+        summary: 'Комплексное сопровождение для учеников 9–11 классов, подготовка к контрольным, экзаменам в вузе, помощь с домашним заданием и задачами.',
+        priceText: 'от 500 ₽',
+        discountText: 'от 450 ₽ первое занятие',
+        serviceId: 'perf',
+        points: [
+          'Повышение успеваемости и подготовка к контрольным — 1 400 ₽',
+          'Подготовка к экзамену в вузе — 1 400 ₽',
+          'Помощь с домашней работой и решением задач — от 500 ₽',
+          'Индивидуальный и групповой формат, Пн–Пт с 07:00 до 23:00'
+        ]
+      }
+    };
+
+    function formatRub(amount) {
+      return amount.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + ' ₽';
+    }
+
+    let toastTimer = null;
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      const text = document.getElementById('toast-text');
+      if (!toast || !text) return;
+      text.textContent = message;
+      toast.classList.add('show');
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2400);
+    }
+
+    function copyText(text, successMsg) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => {
+          showToast(successMsg);
+        }).catch(() => fallbackCopy(text, successMsg));
+      } else {
+        fallbackCopy(text, successMsg);
+      }
+    }
+
+    function fallbackCopy(text, successMsg) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (e) {
+        showToast('Не удалось скопировать');
+      }
+      document.body.removeChild(ta);
+    }
+
+    // Render Price List
+    function renderPriceList() {
+      const container = document.getElementById('price-list-rows');
+      const toggle = document.getElementById('discount-toggle');
+      if (!container || !toggle) return;
+      const applyDiscount = toggle.checked;
+
+      container.innerHTML = SERVICES.map((s) => {
+        const discounted = Math.round(s.price * 0.9);
+        const priceHtml = applyDiscount
+          ? `<div class="text-right">
+               <div class="text-xs text-muted line-through">${s.prefix}${formatRub(s.price)}</div>
+               <div class="font-bold text-base sm:text-lg text-accent">${s.prefix}${formatRub(discounted)}</div>
+             </div>`
+          : `<div class="text-right">
+               <div class="font-bold text-base sm:text-lg text-ink">${s.prefix}${formatRub(s.price)}</div>
+             </div>`;
+
+        return `
+          <div class="px-5 py-4 sm:px-6 sm:py-5 bg-white hover:bg-paper/70 transition-colors flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+            <div class="min-w-0">
+              <div class="font-semibold text-sm sm:text-base text-ink">${s.title}</div>
+              <div class="text-xs text-muted mt-0.5">${s.desc}</div>
+            </div>
+            <div class="flex items-center justify-between sm:justify-end gap-4 shrink-0">
+              ${priceHtml}
+              <button type="button" data-select-service="${s.id}" class="text-xs font-semibold px-3.5 py-2 rounded-lg border border-borderline bg-paper hover:bg-ink hover:text-white hover:border-ink transition-colors cursor-pointer whitespace-nowrap">
+                Выбрать
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      container.querySelectorAll('[data-select-service]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openModal(btn.getAttribute('data-select-service'));
+        });
+      });
+    }
+
+    // Render Program Tab Card
+    function renderProgram(tabKey) {
+      const card = document.getElementById('program-card');
+      const data = PROGRAMS[tabKey];
+      if (!card || !data) return;
+
+      card.innerHTML = `
+        <div class="grid lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-7 space-y-4">
+            <span class="inline-flex items-center px-3 py-1 rounded-full bg-accent-soft text-accent text-xs font-semibold">${data.badge}</span>
+            <h3 class="font-editorial text-2xl sm:text-3xl font-bold text-ink">${data.title}</h3>
+            <p class="text-sm sm:text-base text-muted leading-relaxed">${data.summary}</p>
+            <ul class="space-y-2.5 pt-1">
+              ${data.points.map((p) => `
+                <li class="flex items-start gap-2.5 text-sm text-ink">
+                  <span class="w-5 h-5 rounded-full bg-avito-soft text-avito flex items-center justify-center shrink-0 mt-0.5 text-xs font-bold">✓</span>
+                  <span>${p}</span>
+                </li>
+              `).join('')}
+            </ul>
+          </div>
+          <div class="lg:col-span-5 bg-paper border border-borderline rounded-2xl p-6 space-y-4">
+            <div>
+              <div class="text-xs font-medium text-muted uppercase tracking-wider">Стоимость</div>
+              <div class="font-editorial text-3xl font-bold text-ink mt-1">${data.priceText}</div>
+            </div>
+            <div class="text-xs text-muted border-t border-borderline pt-3 space-y-1">
+              <div>• Онлайн: Google Docs, Telegram, интерактив</div>
+              <div>• График: Пн–Пт с 07:00 до 23:00</div>
+              <div>• Формат: индивидуально или в группе</div>
+            </div>
+            <button type="button" data-program-cta="${data.serviceId}" class="w-full inline-flex items-center justify-center gap-2 bg-ink hover:bg-accent text-white font-medium text-sm px-5 py-3 rounded-xl transition-colors cursor-pointer">
+              <span>Записаться на это направление</span>
+            </button>
+          </div>
+        </div>
+      `;
+
+      const cta = card.querySelector('[data-program-cta]');
+      if (cta) {
+        cta.addEventListener('click', () => openModal(cta.getAttribute('data-program-cta')));
+      }
+    }
+
+    const TELEGRAM_HANDLE = 'Georgepotig';
+
+    function buildRequestMessage(prefix) {
+      const nameEl = document.getElementById(`${prefix}-name`);
+      const contactEl = document.getElementById(`${prefix}-contact`);
+      const sel = document.getElementById(`${prefix}-service`);
+      const fmt = document.getElementById(`${prefix}-format`);
+      const grade = document.getElementById(`${prefix}-grade`);
+      const time = document.getElementById(`${prefix}-time`);
+      const comment = document.getElementById(`${prefix}-comment`);
+      const promo = document.getElementById(`${prefix}-promo`);
+
+      const s = SERVICES.find((item) => item.id === (sel ? sel.value : 'oge')) || SERVICES[0];
+      const usePromo = promo ? promo.checked : false;
+      const finalPrice = usePromo ? Math.round(s.price * 0.9) : s.price;
+
+      const lines = [
+        usePromo ? 'Новая заявка с сайта · СКИДКА (−10%)' : 'Новая заявка с сайта'
+      ];
+      if (nameEl && nameEl.value.trim()) lines.push(`Имя: ${nameEl.value.trim()}`);
+      if (contactEl && contactEl.value.trim()) lines.push(`Контакт: ${contactEl.value.trim()}`);
+      lines.push(`Направление: ${s.title}`);
+      if (fmt) lines.push(`Формат: ${fmt.value}`);
+      if (grade && grade.value.trim()) lines.push(`Класс/курс: ${grade.value.trim()}`);
+      if (time) lines.push(`Удобное время: ${time.value}`);
+      lines.push(`Стоимость 1-го занятия: ${s.prefix}${formatRub(finalPrice)}${usePromo ? ' (со скидкой 10%)' : ''}`);
+      if (comment && comment.value.trim()) lines.push(`Комментарий: ${comment.value.trim()}`);
+
+      return {
+        text: lines.join('\n'),
+        service: s,
+        finalPrice,
+        usePromo,
+        name: nameEl ? nameEl.value.trim() : '',
+        contact: contactEl ? contactEl.value.trim() : ''
+      };
+    }
+
+    async function sendToTelegram(prefix) {
+      const errEl = document.getElementById(`${prefix}-error`);
+      const formEl = document.getElementById(`${prefix}-request-form`);
+      const submitBtn = formEl ? formEl.querySelector('button[type="submit"]') : null;
+      const data = buildRequestMessage(prefix);
+
+      const consentEl = document.getElementById(`${prefix}-consent`);
+      if (!data.name || !data.contact) {
+        if (errEl) {
+          errEl.textContent = 'Пожалуйста, укажите имя и контакт для связи (телефон или @Telegram).';
+          errEl.classList.remove('hidden');
+        }
+        return;
+      }
+      if (consentEl && !consentEl.checked) {
+        if (errEl) {
+          errEl.textContent = 'Пожалуйста, подтвердите согласие на обработку персональных данных.';
+          errEl.classList.remove('hidden');
+        }
+        return;
+      }
+      if (errEl) errEl.classList.add('hidden');
+
+      const originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.classList.add('opacity-70');
+        submitBtn.innerHTML = '<span>Отправляем заявку...</span>';
+      }
+
+      const box = document.getElementById('recent-request-box');
+      const summary = document.getElementById('recent-request-summary');
+
+      let sentToBot = false;
+      try {
+        const res = await fetch('/api/lead', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text: data.text, website: document.getElementById(`${prefix}-website`)?.value || '' })
+        });
+        if (res.ok) {
+          sentToBot = true;
+        }
+      } catch (e) {
+        sentToBot = false;
+      }
+
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.classList.remove('opacity-70');
+        submitBtn.innerHTML = originalBtnHtml;
+      }
+
+      if (summary) {
+        summary.textContent = `${data.name} (${data.contact}) · ${data.service.title} · ${data.service.prefix}${formatRub(data.finalPrice)}`;
+      }
+      if (box) box.classList.remove('hidden');
+
+      if (sentToBot) {
+        showToast('Заявка отправлена! Георгий скоро с вами свяжется');
+        if (prefix === 'modal') {
+          setTimeout(() => closeModal(), 900);
+        }
+        const nameInput = document.getElementById(`${prefix}-name`);
+        const contactInput = document.getElementById(`${prefix}-contact`);
+        const commentInput = document.getElementById(`${prefix}-comment`);
+        if (nameInput) nameInput.value = '';
+        if (contactInput) contactInput.value = '';
+        if (commentInput) commentInput.value = '';
+        updateFormPreview(prefix);
+      } else {
+        copyText(data.text, 'Заявка скопирована — открываем Telegram (@Georgepotig)');
+        const tgUrl = `https://t.me/${TELEGRAM_HANDLE}?text=${encodeURIComponent(data.text)}`;
+        // после await браузер может заблокировать новое окно — тогда переходим в текущем
+        const tgWindow = window.open(tgUrl, '_blank');
+        if (tgWindow) tgWindow.opener = null;
+        else window.location.href = tgUrl;
+      }
+    }
+
+    // Modal & Form Logic
+    function populateServiceSelects() {
+      const optionsHtml = SERVICES.map((s) => `<option value="${s.id}">${s.title} (${s.prefix}${formatRub(s.price)})</option>`).join('');
+      ['modal-service', 'inline-service'].forEach((id) => {
+        const sel = document.getElementById(id);
+        if (sel) sel.innerHTML = optionsHtml;
+      });
+    }
+
+    function updateFormPreview(prefix) {
+      const data = buildRequestMessage(prefix);
+      const preview = document.getElementById(`${prefix}-preview`);
+      const hint = document.getElementById(`${prefix}-price-hint`);
+      if (preview) preview.value = data.text;
+      if (hint) {
+        hint.textContent = data.usePromo
+          ? `1-е занятие со скидкой 10%: ${data.service.prefix}${formatRub(data.finalPrice)}`
+          : `Стоимость: ${data.service.prefix}${formatRub(data.finalPrice)}`;
+      }
+    }
+
+    function updateModalPreview() {
+      updateFormPreview('modal');
+    }
+
+    function openModal(serviceId) {
+      const modal = document.getElementById('booking-modal');
+      const sel = document.getElementById('modal-service');
+      const discountToggle = document.getElementById('discount-toggle');
+      const modalPromo = document.getElementById('modal-promo');
+      if (!modal) return;
+      if (sel && serviceId) sel.value = serviceId;
+      if (discountToggle && modalPromo) modalPromo.checked = discountToggle.checked;
+      updateModalPreview();
+      modal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('booking-modal');
+      if (!modal) return;
+      modal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+
+    // Initialize
+    document.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide && typeof window.lucide.createIcons === 'function') {
+        window.lucide.createIcons();
+      }
+
+      populateServiceSelects();
+      renderPriceList();
+      renderProgram('oge');
+      updateFormPreview('inline');
+
+      // Discount toggle
+      const discountToggle = document.getElementById('discount-toggle');
+      if (discountToggle) {
+        discountToggle.addEventListener('change', renderPriceList);
+      }
+
+      // Tabs
+      const tabBtns = document.querySelectorAll('.tab-btn');
+      tabBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          tabBtns.forEach((b) => b.setAttribute('aria-selected', 'false'));
+          btn.setAttribute('aria-selected', 'true');
+          renderProgram(btn.getAttribute('data-tab'));
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+          const item = trigger.closest('.faq-item');
+          if (!item) return;
+          const isOpen = item.getAttribute('data-open') === 'true';
+          document.querySelectorAll('.faq-item').forEach((el) => el.setAttribute('data-open', 'false'));
+          item.setAttribute('data-open', isOpen ? 'false' : 'true');
+        });
+      });
+
+      // Mobile menu
+      const menuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          menuBtn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+        });
+        mobileMenu.querySelectorAll('.mobile-link').forEach((el) => {
+          el.addEventListener('click', () => {
+            mobileMenu.classList.add('hidden');
+            menuBtn.setAttribute('aria-expanded', 'false');
+          });
+        });
+      }
+
+      // Copy promo word buttons
+      const copyPromoBtn = document.getElementById('copy-promo-btn');
+      if (copyPromoBtn) {
+        copyPromoBtn.addEventListener('click', () => copyText('СКИДКА', 'Слово «СКИДКА» скопировано'));
+      }
+
+
+      // Modal open/close triggers
+      document.querySelectorAll('[data-open-modal="true"]').forEach((btn) => {
+        btn.addEventListener('click', () => openModal('oge'));
+      });
+      const closeBtn = document.getElementById('close-modal-btn');
+      if (closeBtn) closeBtn.addEventListener('click', closeModal);
+      const modalBackdrop = document.getElementById('booking-modal');
+      if (modalBackdrop) {
+        modalBackdrop.addEventListener('click', (e) => {
+          if (e.target === modalBackdrop) closeModal();
+        });
+      }
+      const privacyModal = document.getElementById('privacy-modal');
+      const closePrivacyBtn = document.getElementById('close-privacy-btn');
+      function openPrivacy() {
+        if (!privacyModal) return;
+        privacyModal.classList.add('open');
+        document.body.style.overflow = 'hidden';
+      }
+      function closePrivacy() {
+        if (!privacyModal) return;
+        privacyModal.classList.remove('open');
+        if (!modalBackdrop || !modalBackdrop.classList.contains('open')) {
+          document.body.style.overflow = '';
+        }
+      }
+      document.querySelectorAll('[data-open-privacy="true"]').forEach((btn) => {
+        btn.addEventListener('click', openPrivacy);
+      });
+      if (closePrivacyBtn) closePrivacyBtn.addEventListener('click', closePrivacy);
+      if (privacyModal) {
+        privacyModal.addEventListener('click', (e) => {
+          if (e.target === privacyModal) closePrivacy();
+        });
+      }
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          closePrivacy();
+          closeModal();
+        }
+      });
+
+      // Modal & Inline inputs sync
+      ['name', 'contact', 'service', 'format', 'grade', 'time', 'comment', 'promo'].forEach((field) => {
+        const mEl = document.getElementById(`modal-${field}`);
+        if (mEl) {
+          mEl.addEventListener('input', () => updateFormPreview('modal'));
+          mEl.addEventListener('change', () => updateFormPreview('modal'));
+        }
+        const iEl = document.getElementById(`inline-${field}`);
+        if (iEl) {
+          iEl.addEventListener('input', () => updateFormPreview('inline'));
+          iEl.addEventListener('change', () => updateFormPreview('inline'));
+        }
+      });
+
+      // Form submit handlers -> open Telegram with prefilled request
+      const modalForm = document.getElementById('modal-request-form');
+      if (modalForm) {
+        modalForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          sendToTelegram('modal');
+        });
+      }
+      const inlineForm = document.getElementById('inline-request-form');
+      if (inlineForm) {
+        inlineForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          sendToTelegram('inline');
+        });
+      }
+
+      // Instagram-style Reviews Carousel
+      const reviewsTrack = document.getElementById('reviews-track');
+      const reviewCounter = document.getElementById('review-counter');
+      const reviewDots = Array.from(document.querySelectorAll('#reviews-dots .carousel-dot'));
+      const totalReviews = reviewDots.length;
+
+      function getCurrentReviewIndex() {
+        if (!reviewsTrack || !reviewsTrack.clientWidth) return 0;
+        return Math.max(0, Math.min(totalReviews - 1, Math.round(reviewsTrack.scrollLeft / reviewsTrack.clientWidth)));
+      }
+
+      function updateCarouselUI(index) {
+        if (reviewCounter) reviewCounter.textContent = `${index + 1} / ${totalReviews}`;
+        reviewDots.forEach((dot, i) => dot.setAttribute('data-active', i === index ? 'true' : 'false'));
+      }
+
+      function goToReview(index) {
+        if (!reviewsTrack) return;
+        const wrapped = (index + totalReviews) % totalReviews;
+        reviewsTrack.scrollTo({ left: wrapped * reviewsTrack.clientWidth, behavior: 'smooth' });
+        updateCarouselUI(wrapped);
+      }
+
+      if (reviewsTrack) {
+        let scrollRaf = null;
+        reviewsTrack.addEventListener('scroll', () => {
+          if (scrollRaf) cancelAnimationFrame(scrollRaf);
+          scrollRaf = requestAnimationFrame(() => updateCarouselUI(getCurrentReviewIndex()));
+        }, { passive: true });
+
+        reviewsTrack.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            goToReview(getCurrentReviewIndex() + 1);
+          } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            goToReview(getCurrentReviewIndex() - 1);
+          }
+        });
+
+        // Mouse drag support for desktop
+        let isDown = false;
+        let startX = 0;
+        let startScroll = 0;
+        reviewsTrack.addEventListener('mousedown', (e) => {
+          isDown = true;
+          startX = e.pageX;
+          startScroll = reviewsTrack.scrollLeft;
+        });
+        window.addEventListener('mouseup', () => {
+          if (!isDown) return;
+          isDown = false;
+          goToReview(getCurrentReviewIndex());
+        });
+        reviewsTrack.addEventListener('mousemove', (e) => {
+          if (!isDown) return;
+          e.preventDefault();
+          const walk = e.pageX - startX;
+          reviewsTrack.scrollLeft = startScroll - walk;
+        });
+
+        window.addEventListener('resize', () => {
+          const idx = getCurrentReviewIndex();
+          reviewsTrack.scrollTo({ left: idx * reviewsTrack.clientWidth, behavior: 'auto' });
+        });
+      }
+
+      reviewDots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          goToReview(parseInt(dot.getAttribute('data-slide-to'), 10) || 0);
+        });
+      });
+
+      ['review-prev-btn', 'review-prev-mobile'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', () => goToReview(getCurrentReviewIndex() - 1));
+      });
+      ['review-next-btn', 'review-next-mobile'].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) el.addEventListener('click', () => goToReview(getCurrentReviewIndex() + 1));
+      });
+
+      // Copy message buttons
+      const copyMsgBtn = document.getElementById('copy-message-btn');
+      if (copyMsgBtn) {
+        copyMsgBtn.addEventListener('click', () => {
+          const data = buildRequestMessage('modal');
+          copyText(data.text, 'Текст заявки скопирован');
+        });
+      }
+      const inlineCopyBtn = document.getElementById('inline-copy-btn');
+      if (inlineCopyBtn) {
+        inlineCopyBtn.addEventListener('click', () => {
+          const data = buildRequestMessage('inline');
+          copyText(data.text, 'Текст заявки скопирован');
+        });
+      }
+    });
+  </script>
+</body>
+</html>
