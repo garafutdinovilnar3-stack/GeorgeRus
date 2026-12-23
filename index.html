@@ -6,10 +6,10 @@
   <title>Потапов Георгий — Репетитор по русскому языку (ОГЭ и ЕГЭ на высокий балл)</title>
   <meta name="description" content="Онлайн-подготовка к ОГЭ и ЕГЭ по русскому языку с Потаповым Георгием. Опыт 5 лет, рейтинг 5,0 на Авито (14 отзывов), упор на сочинение и изложение. Цены от 500 ₽." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://georgerusrep.vercel.app" />
+  <meta property="og:url" content="https://georgerusrepet.vercel.app" />
   <meta property="og:title" content="Потапов Георгий — Репетитор по русскому языку (ОГЭ и ЕГЭ)" />
   <meta property="og:description" content="Онлайн-подготовка к ОГЭ и ЕГЭ 2027. Опыт 5 лет, 5,0 на Авито, индивидуальная программа, отчёты для родителей. Цены от 500 ₽." />
-  <meta property="og:image" content="https://georgerusrep.vercel.app/img/portrait.jpg" />
+  <meta property="og:image" content="https://georgerusrepet.vercel.app/img/portrait.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
@@ -221,6 +221,7 @@
                 <i data-lucide="send" class="w-4 h-4 text-accent"></i>
                 <span>Telegram</span>
               </a>
+              <a href="#mini-test" class="text-sm font-medium text-accent underline underline-offset-4 py-2">Проверить себя за 3 минуты</a>
             </div>
 
             <!-- Compact key stats -->
@@ -540,6 +541,91 @@
         </div>
       </div>
     </section>
+
+    <section id="mini-test">
+<style>
+#mini-test{--a:#A63429;max-width:672px;margin:0 auto;padding:56px 16px;font:inherit;color:inherit}
+#mini-test button,#mini-test .mt-cta{font:inherit;cursor:pointer;border:2px solid var(--a);border-radius:10px;padding:12px 16px;background:transparent;color:inherit}
+#mini-test .mt-tabs{display:flex;gap:8px;margin-bottom:20px}
+#mini-test .mt-tabs button[aria-pressed=true],#mini-test .mt-cta{background:var(--a);color:#fff}
+#mini-test .mt-opt{display:block;width:100%;text-align:left;margin:8px 0}
+#mini-test .mt-opt:disabled{cursor:default;opacity:1}
+#mini-test .ok{border-color:#1a8a4a;background:#1a8a4a22}
+#mini-test .bad{border-color:#c93636;background:#c9363622}
+#mini-test .mt-cta{display:inline-block;text-decoration:none;margin:0 8px 8px 0}
+#mini-test h2,#mini-test h3{font-family:'Playfair Display',Georgia,serif;font-weight:700}
+#mini-test h2{font-size:1.875rem;line-height:1.2;margin-bottom:8px}
+#mini-test h3{font-size:1.25rem;margin:8px 0 12px}
+#mini-test p{margin-bottom:12px}
+#mini-test .mt-opt{background:#fff;border-color:#E6E2DA}
+#mini-test .mt-opt.ok{border-color:#1F8A56;background:#E9F5EE}
+#mini-test .mt-opt.bad{border-color:#A63429;background:#F8ECEA}
+</style>
+<h2>Проверьте себя за 3 минуты</h2>
+<p>5 заданий по темам экзамена. После каждого ответа появится объяснение.</p>
+<div class="mt-tabs">
+  <button type="button" data-exam="ОГЭ" aria-pressed="true">ОГЭ, 9 класс</button>
+  <button type="button" data-exam="ЕГЭ" aria-pressed="false">ЕГЭ, 11 класс</button>
+</div>
+<div class="mt-body" aria-live="polite"></div>
+<p><a href="https://fipi.ru/materials" target="_blank" rel="noopener">Больше заданий: открытый банк на сайте ФИПИ</a></p>
+<script>
+(function(){
+// Вопрос: [тема, текст, варианты, номер верного (с 0), объяснение]
+var Q={
+"ОГЭ":[
+["Грамматическая основа","Где грамматическая основа: «Мне сегодня не спится»?",["мне не спится","не спится","сегодня не спится"],1,"Предложение безличное: есть только сказуемое «не спится»."],
+["Причастный оборот","Где нужны запятые: «Солнце (1) скрывшееся за лесом (2) ещё освещало (3) верхушки сосен»?",["1, 2","1, 3","только 2"],0,"Причастный оборот после определяемого слова выделяется с двух сторон."],
+["Н и НН","В каком слове пишется НН?",["кожа..ый","ветре..ый","стекля..ый","гуси..ый"],2,"«Стеклянный» входит в исключения: стеклянный, оловянный, деревянный."],
+["НЕ с разными частями речи","Где НЕ пишется раздельно?",["(не)годовать","(не)ряха","(не)был","(не)взрачный"],2,"НЕ с глаголами пишется раздельно. Остальные слова здесь без НЕ не употребляются."],
+["Виды связи","Какая связь в словосочетании «читать вслух»?",["согласование","управление","примыкание"],2,"Наречие не изменяется и примыкает к глаголу по смыслу."]],
+"ЕГЭ":[
+["Ударение","Где ударение поставлено верно?",["звОнит","тОрты","красивЕе","катАлог"],1,"Правильно: звонИт, тОрты, красИвее, каталОг."],
+["Лексические нормы","В каком предложении нет ошибки?",["Оплатите за проезд.","Он надел тёплую куртку.","Мы вернулись обратно.","Благодаря пожару дом сгорел."],1,"Надевают вещь, одевают кого-то. В других примерах ошибки в управлении, плеоназм и неудачное «благодаря»."],
+["Грамматические нормы","Какое предложение построено правильно?",["Подъезжая к станции, у меня слетела шляпа.","По приезде в город мы пошли в музей.","Поезд прибыл согласно расписания."],1,"«По приезде» значит «после приезда». Правильно: «согласно расписанию»; деепричастие должно относиться к подлежащему."],
+["Правописание приставок","В каком ряду в обоих словах пропущена одна и та же буква?",["пр..ехать, пр..рвать","пр..одолеть, пр..града","бе..шумный, ра..бить","под..грать, сверх..дея"],1,"Преодолеть, преграда: в обоих словах Е."],
+["Пунктуация","Где нужны запятые: «Как ни старался (1) он не мог уснуть (2) и (3) лишь под утро задремал»?",["только 1","1, 2","1, 2, 3"],0,"Запятая отделяет придаточное. «И» соединяет однородные сказуемые, перед ним запятая не нужна."]]
+};
+var root=document.getElementById('mini-test'),body=root.querySelector('.mt-body'),exam='ОГЭ',i,score,wrong;
+function el(tag,text,cls){var e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function start(){i=0;score=0;wrong=[];show()}
+function show(){
+  var q=Q[exam][i];body.textContent='';
+  body.append(el('p','Задание '+(i+1)+' из '+Q[exam].length+'. '+q[0]),el('h3',q[1]));
+  q[2].forEach(function(t,n){
+    var b=el('button',t,'mt-opt');b.type='button';
+    b.onclick=function(){
+      var all=body.querySelectorAll('.mt-opt');
+      all.forEach(function(x){x.disabled=true});
+      all[q[3]].classList.add('ok');
+      if(n===q[3])score++;else{b.classList.add('bad');wrong.push(q[0])}
+      var next=el('button',i<Q[exam].length-1?'Следующее задание':'Показать результат','mt-cta');
+      next.type='button';
+      next.onclick=function(){++i<Q[exam].length?show():result()};
+      body.append(el('p',(n===q[3]?'Верно. ':'Неверно. ')+q[4]),next);
+    };
+    body.append(b);
+  });
+}
+function result(){
+  body.textContent='';
+  var msg='Здравствуйте! Прошёл(а) мини-тест '+exam+' на сайте: '+score+' из '+Q[exam].length+'. '+(wrong.length?'Хочу разобрать темы: '+wrong.join(', ')+'.':'Хочу записаться на урок.');
+  var a=el('a',wrong.length?'Разобрать ошибки на уроке':'Записаться на урок','mt-cta');
+  a.href='https://t.me/Georgepotig?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener';
+  var again=el('button','Пройти ещё раз');again.type='button';again.onclick=start;
+  body.append(el('h3','Ваш результат: '+score+' из '+Q[exam].length),el('p',wrong.length?'Стоит повторить: '+wrong.join(', ')+'.':'Все ответы верные. На уроке можно перейти к сочинению и изложению.'),a,again);
+}
+root.querySelectorAll('[data-exam]').forEach(function(t){
+  t.onclick=function(){
+    exam=t.dataset.exam;
+    root.querySelectorAll('[data-exam]').forEach(function(x){x.setAttribute('aria-pressed',x===t)});
+    start();
+  };
+});
+start();
+})();
+</script>
+</section>
 
     <!-- How Lessons Work -->
     <section id="process" class="py-16 sm:py-20 bg-white border-y border-borderline">
